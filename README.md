@@ -54,4 +54,4 @@ Processed images and the QR code are committed; the Python scripts that produced
 
 ## License
 
-A non-commercial hobby project, made with care (and flour). No license file yet — if you'd like to reuse something, just ask.
+Released under the [MIT License](LICENSE) — a non-commercial hobby project, made with care (and flour). Feel free to reuse anything; the pizzas, however, you'll have to earn an invitation for.
