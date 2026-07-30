@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+  (function () {
+    var d = document.documentElement, q = new URLSearchParams(location.search);
+    function stored(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+    var t = q.get("theme") || stored("pl-theme");
+    if (t !== "dark" && t !== "light") {
+      t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    }
+    d.dataset.theme = t;
+    var l = q.get("lang") || stored("pl-lang");
+    if (l !== "it" && l !== "en") {
+      l = ((navigator.language || "en").toLowerCase().indexOf("it") === 0) ? "it" : "en";
+    }
+    d.lang = l;
+  })();
+  </script>
+  <title>Menù · Menu — Pizza Ligato</title>
+  <meta name="description" content="La selezione di Pizza Ligato: pizze classiche e speciali d'autore dal forno a legna. Pizza Ligato's selection: classic and signature wood-fired pizzas.">
+  <link rel="canonical" href="https://giovanniligato.github.io/Pizza-Ligato/menu.html">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#faf7f2">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="La Nostra Selezione — Pizza Ligato">
+  <meta property="og:description" content="Pizze classiche e speciali d'autore dal forno a legna. Classic and signature wood-fired pizzas.">
+  <meta property="og:url" content="https://giovanniligato.github.io/Pizza-Ligato/menu.html">
+  <meta property="og:image" content="https://giovanniligato.github.io/Pizza-Ligato/assets/img/og-image.jpg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon/favicon-192.png">
+  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/cormorant-garamond-v21-latin-600.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-v20-latin-regular.woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<svg style="display:none" aria-hidden="true">
+  <defs>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="4"/>
+      <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+    </symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+    </symbol>
+    <symbol id="i-github" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+      <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.05.78 2.12v3.15c0 .3.21.66.8.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#main"><span lang="it">Vai al contenuto</span><span lang="en">Skip to content</span></a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="logo" aria-hidden="true"></span>
+      <span class="brand-name">Pizza Ligato</span>
+    </a>
+    <nav class="site-nav" aria-label="Principale / Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" aria-current="page"><span lang="it">Menù</span><span lang="en">Menu</span></a></li>
+        <li><a href="recipe.html"><span lang="it">L'Impasto</span><span lang="en">The Dough</span></a></li>
+      </ul>
+    </nav>
+    <div class="controls">
+      <button class="icon-btn lang-btn" id="lang-toggle" type="button" aria-label="Switch language">
+        <span class="lang-opt lang-opt-it">IT</span><span class="lang-dot" aria-hidden="true">·</span><span class="lang-opt lang-opt-en">EN</span>
+      </button>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="Tema chiaro / scuro — Light / dark theme">
+        <svg class="i-moon-btn" aria-hidden="true"><use href="#i-moon"/></svg>
+        <svg class="i-sun-btn" aria-hidden="true"><use href="#i-sun"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="page-hero">
+    <span class="eyebrow"><span lang="it">Il menù</span><span lang="en">The menu</span></span>
+    <h1><span lang="it">La Nostra Selezione</span><span lang="en">Our Selection</span></h1>
+    <div class="dot-sep" aria-hidden="true">·</div>
+    <p class="lead">
+      <span lang="it">Poche pizze, scelte con cura: impasto a lunga lievitazione, ingredienti selezionati e la fiamma viva del forno a legna.</span>
+      <span lang="en">A short list, chosen with care: slow-fermented dough, selected ingredients and the open flame of the wood-fired oven.</span>
+    </p>
+    <img class="menu-hero-img" src="assets/img/margherita-cutout-600.webp"
+         width="600" height="547"
+         alt="La nostra pizza margherita appena sfornata"
+         data-alt-it="La nostra pizza margherita appena sfornata"
+         data-alt-en="Our freshly baked margherita pizza">
+  </div>
+
+  <div class="menu-col">
+
+    <section class="menu-section" aria-labelledby="classiche-title">
+      <div class="menu-section-head">
+        <span class="eyebrow"><span lang="it">Le intramontabili</span><span lang="en">The timeless ones</span></span>
+        <h2 id="classiche-title"><span lang="it">Classiche</span><span lang="en">Classics</span></h2>
+      </div>
+      <ul class="menu-list">
+        <li class="menu-item">
+          <h3 class="menu-item-name">Margherita</h3>
+          <p class="menu-item-desc" lang="it">pomodoro, mozzarella, basilico</p>
+          <p class="menu-item-desc" lang="en">tomato, mozzarella, basil</p>
+        </li>
+        <li class="menu-item">
+          <h3 class="menu-item-name">Marinara</h3>
+          <p class="menu-item-desc" lang="it">pomodoro, origano, olio extra vergine di oliva</p>
+          <p class="menu-item-desc" lang="en">tomato, oregano, extra virgin olive oil</p>
+        </li>
+        <li class="menu-item">
+          <h3 class="menu-item-name">Miriam</h3>
+          <p class="menu-item-desc" lang="it">pomodoro, mozzarella, olive</p>
+          <p class="menu-item-desc" lang="en">tomato, mozzarella, olives</p>
+        </li>
+        <li class="menu-item">
+          <h3 class="menu-item-name">Vegetariana</h3>
+          <p class="menu-item-desc" lang="it">pomodoro, mozzarella, peperonata</p>
+          <p class="menu-item-desc" lang="en">tomato, mozzarella, stewed peppers</p>
+        </li>
+        <li class="menu-item">
+          <h3 class="menu-item-name">Erbaviva</h3>
+          <p class="menu-item-desc" lang="it">pomodoro, mozzarella, prosciutto cotto alle erbe, olive</p>
+          <p class="menu-item-desc" lang="en">tomato, mozzarella, herb-infused cooked ham, olives</p>
+        </li>
+        <li class="menu-item">
+          <h3 class="menu-item-name">Cruda</h3>
+          <p class="menu-item-desc" lang="it">pomodoro, mozzarella, prosciutto crudo</p>
+          <p class="menu-item-desc" lang="en">tomato, mozzarella, Parma ham (prosciutto crudo)</p>
+        </li>
+        <li class="menu-item">
+          <h3 class="menu-item-name">Rustica</h3>
+          <p class="menu-item-desc" lang="it">pomodoro, mozzarella, salsiccia, funghi</p>
+          <p class="menu-item-desc" lang="en">tomato, mozzarella, sausage, mushrooms</p>
+        </li>
+        <li class="menu-item">
+          <h3 class="menu-item-name">Gialla</h3>
+          <p class="menu-item-desc" lang="it">pomodoro, mozzarella, mais</p>
+          <p class="menu-item-desc" lang="en">tomato, mozzarella, corn</p>
+        </li>
+        <li class="menu-item">
+          <h3 class="menu-item-name">Selvatica</h3>
+          <p class="menu-item-desc" lang="it">focaccia: olio extra vergine di oliva, rosmarino, sale</p>
+          <p class="menu-item-desc" lang="en">focaccia: extra virgin olive oil, rosemary, salt</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="menu-section" aria-labelledby="speciali-title">
+      <div class="menu-section-head">
+        <span class="eyebrow"><span lang="it">Le firme della casa</span><span lang="en">The house signatures</span></span>
+        <h2 id="speciali-title"><span lang="it">Speciali</span><span lang="en">Signature</span></h2>
+      </div>
+      <ul class="menu-list">
+        <li class="menu-item">
+          <h3 class="menu-item-name">M2.0</h3>
+          <p class="menu-item-desc" lang="it">pomodoro, mozzarella, basilico, pomodorini freschi a fette, parmigiano grattugiato</p>
+          <p class="menu-item-desc" lang="en">tomato, mozzarella, basil, fresh sliced cherry tomatoes, grated parmesan</p>
+        </li>
+        <li class="menu-item">
+          <h3 class="menu-item-name">Maialina</h3>
+          <p class="menu-item-desc" lang="it">besciamella, mozzarella, salsiccia, pancetta</p>
+          <p class="menu-item-desc" lang="en">béchamel, mozzarella, sausage, pancetta</p>
+        </li>
+        <li class="menu-item">
+          <h3 class="menu-item-name">Yin e Yang</h3>
+          <p class="menu-item-desc" lang="it">pomodoro, mozzarella, salame piccante, miele <span class="menu-after">(in uscita)</span></p>
+          <p class="menu-item-desc" lang="en">tomato, mozzarella, spicy salami, honey <span class="menu-after">(added after bake)</span></p>
+        </li>
+        <li class="menu-item">
+          <h3 class="menu-item-name">Marta</h3>
+          <p class="menu-item-desc" lang="it">pomodoro, salame piccante, salsiccia, peperonata</p>
+          <p class="menu-item-desc" lang="en">tomato, spicy salami, sausage, stewed peppers</p>
+        </li>
+        <li class="menu-item">
+          <h3 class="menu-item-name">Va be'</h3>
+          <p class="menu-item-desc" lang="it">pomodoro, mozzarella, salsiccia, olive, peperonata, funghi</p>
+          <p class="menu-item-desc" lang="en">tomato, mozzarella, sausage, olives, stewed peppers, mushrooms</p>
+        </li>
+        <li class="menu-item">
+          <h3 class="menu-item-name">Corallo</h3>
+          <p class="menu-item-desc" lang="it">pesto, mozzarella, salsiccia</p>
+          <p class="menu-item-desc" lang="en">pesto, mozzarella, sausage</p>
+        </li>
+        <li class="menu-item">
+          <h3 class="menu-item-name">Zefiro</h3>
+          <p class="menu-item-desc" lang="it">pomodoro, mozzarella, zucchine, menta</p>
+          <p class="menu-item-desc" lang="en">tomato, mozzarella, zucchini, mint</p>
+        </li>
+        <li class="menu-item">
+          <h3 class="menu-item-name">Liguria Ribelle</h3>
+          <p class="menu-item-desc" lang="it">pomodoro, pesto, pomodorini, olive, capperi, origano</p>
+          <p class="menu-item-desc" lang="en">tomato, pesto, cherry tomatoes, olives, capers, oregano</p>
+        </li>
+        <li class="menu-item">
+          <h3 class="menu-item-name">Hulk</h3>
+          <p class="menu-item-desc" lang="it">pesto, grana a scaglie</p>
+          <p class="menu-item-desc" lang="en">pesto, grana shavings</p>
+        </li>
+        <li class="menu-item">
+          <h3 class="menu-item-name">A Calabrisi</h3>
+          <p class="menu-item-desc" lang="it">pomodoro, mozzarella, 'nduja, burrata <span class="menu-after">(in uscita)</span></p>
+          <p class="menu-item-desc" lang="en">tomato, mozzarella, 'nduja, burrata <span class="menu-after">(added after bake)</span></p>
+        </li>
+        <li class="menu-item">
+          <h3 class="menu-item-name">Montanara Bianca</h3>
+          <p class="menu-item-desc" lang="it">besciamella, mozzarella, salsiccia, funghi</p>
+          <p class="menu-item-desc" lang="en">béchamel, mozzarella, sausage, mushrooms</p>
+        </li>
+        <li class="menu-item">
+          <h3 class="menu-item-name">Carbonara Sbagliata</h3>
+          <p class="menu-item-desc" lang="it">besciamella, mozzarella, pancetta, pepe nero</p>
+          <p class="menu-item-desc" lang="en">béchamel, mozzarella, pancetta, black pepper</p>
+        </li>
+      </ul>
+    </section>
+
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <span class="logo footer-logo" aria-hidden="true"></span>
+  <p class="footer-note">
+    <span lang="it">Il menù cambia con le stagioni e l'umore del pizzaiolo.</span>
+    <span lang="en">The menu follows the seasons and the pizzaiolo's mood.</span>
+  </p>
+  <div class="footer-links">
+    <a href="https://github.com/giovanniligato/Pizza-Ligato" rel="noopener">
+      <svg aria-hidden="true"><use href="#i-github"/></svg>
+      <span>GitHub</span>
+    </a>
+  </div>
+  <p class="footer-fine">
+    <span lang="it">Pizza Ligato — un progetto hobby non commerciale, fatto con cura (e farina).</span>
+    <span lang="en">Pizza Ligato — a non-commercial hobby project, made with care (and flour).</span>
+  </p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
