@@ -352,6 +352,7 @@ html[data-theme="dark"] .i-moon-btn { display: none; }
   position: relative;
   min-height: calc(100svh - 63px);
   display: grid;
+  grid-template-columns: 100%; /* cap the track so long children wrap instead of widening it */
   place-items: center;
   text-align: center;
   padding: 4rem 1.5rem 5.5rem;
@@ -878,6 +879,7 @@ html[data-theme="dark"] .i-moon-btn { display: none; }
 .error-hero {
   min-height: calc(100svh - 63px);
   display: grid;
+  grid-template-columns: 100%;
   place-items: center;
   text-align: center;
   padding: 4rem 1.5rem;
