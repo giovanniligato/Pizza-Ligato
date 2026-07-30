@@ -20,6 +20,9 @@
   })();
   </script>
   <title>404 — Pizza Ligato</title>
+  <!-- GitHub Pages serves 404.html at ANY missing URL, including nested paths,
+       so this page (only) needs a base for its relative URLs to resolve. -->
+  <base href="/Pizza-Ligato/">
   <meta name="robots" content="noindex">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#faf7f2">
@@ -34,7 +37,7 @@
   <section class="error-hero">
     <div>
       <span class="logo logo-hero" aria-hidden="true"></span>
-      <p class="error-code">404</p>
+      <h1 class="error-code">404</h1>
       <p>
         <span lang="it">Questa pizza non esiste.</span>
         <span lang="en">This pizza doesn't exist.</span>

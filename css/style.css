@@ -61,7 +61,7 @@
   --text-muted: #666666;
   --gold: #d4a574;      /* decorative only in light mode (large text, rules) */
   --gold-ink: #8b6a3f;  /* gold for small text and links, AA on ivory */
-  --brown: #8b7355;
+  --brown: #806a50;     /* 4.8:1 on ivory, 5.1:1 on white — AA for normal text */
   --line: #e7ddcf;
   --ember: #b3542e;
   --shadow: 0 1px 2px rgba(26, 26, 26, 0.06);
@@ -69,6 +69,7 @@
   --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 
+  --header-h: 63px;
   --content-w: 1080px;
   --prose-w: 65ch;
   --menu-w: 640px;
@@ -154,6 +155,18 @@ a:hover { color: var(--text); }
 }
 .skip-link:focus { top: 1rem; }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -180,6 +193,7 @@ a:hover { color: var(--text); }
   position: sticky;
   top: 0;
   z-index: 50;
+  background-color: var(--bg); /* fallback for browsers without color-mix() */
   background-color: color-mix(in srgb, var(--bg) 88%, transparent);
   -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
@@ -273,7 +287,7 @@ a:hover { color: var(--text); }
   width: auto;
   gap: 0.35rem;
   padding-inline: 0.85rem;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.08em;
 }
@@ -287,6 +301,7 @@ html[data-theme="light"] .i-sun-btn { display: none; }
 html[data-theme="dark"] .i-moon-btn { display: none; }
 
 @media (max-width: 719px) {
+  :root { --header-h: 102px; } /* header wraps to two rows */
   .header-inner { justify-content: space-between; }
   .site-nav { order: 3; width: 100%; }
   .site-nav ul { justify-content: center; gap: 1.5rem; }
@@ -309,7 +324,7 @@ html[data-theme="dark"] .i-moon-btn { display: none; }
 
 .eyebrow {
   display: block;
-  font-size: 0.74rem;
+  font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -350,7 +365,8 @@ html[data-theme="dark"] .i-moon-btn { display: none; }
    -------------------------------------------------------------------------- */
 .hero {
   position: relative;
-  min-height: calc(100svh - 63px);
+  min-height: calc(100vh - var(--header-h)); /* fallback for browsers without svh */
+  min-height: calc(100svh - var(--header-h));
   display: grid;
   grid-template-columns: 100%; /* cap the track so long children wrap instead of widening it */
   place-items: center;
@@ -485,7 +501,7 @@ html[data-theme="dark"] .i-moon-btn { display: none; }
 .stat-label {
   display: block;
   margin-top: 0.4rem;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -877,7 +893,8 @@ html[data-theme="dark"] .i-moon-btn { display: none; }
    404
    -------------------------------------------------------------------------- */
 .error-hero {
-  min-height: calc(100svh - 63px);
+  min-height: calc(100vh - var(--header-h));
+  min-height: calc(100svh - var(--header-h));
   display: grid;
   grid-template-columns: 100%;
   place-items: center;

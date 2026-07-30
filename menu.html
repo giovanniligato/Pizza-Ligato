@@ -73,7 +73,7 @@
       <button class="icon-btn lang-btn" id="lang-toggle" type="button" aria-label="Switch language">
         <span class="lang-opt lang-opt-it">IT</span><span class="lang-dot" aria-hidden="true">·</span><span class="lang-opt lang-opt-en">EN</span>
       </button>
-      <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="Tema chiaro / scuro — Light / dark theme">
+      <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="Tema scuro">
         <svg class="i-moon-btn" aria-hidden="true"><use href="#i-moon"/></svg>
         <svg class="i-sun-btn" aria-hidden="true"><use href="#i-sun"/></svg>
       </button>
@@ -91,11 +91,14 @@
       <span lang="it">Poche pizze, scelte con cura: impasto a lunga lievitazione, ingredienti selezionati e la fiamma viva del forno a legna.</span>
       <span lang="en">A short list, chosen with care: slow-fermented dough, selected ingredients and the open flame of the wood-fired oven.</span>
     </p>
-    <img class="menu-hero-img" src="assets/img/margherita-cutout-600.webp"
-         width="600" height="547"
-         alt="La nostra pizza margherita appena sfornata"
-         data-alt-it="La nostra pizza margherita appena sfornata"
-         data-alt-en="Our freshly baked margherita pizza">
+    <picture>
+      <source type="image/webp" srcset="assets/img/margherita-cutout-600.webp">
+      <img class="menu-hero-img" src="assets/img/margherita-cutout-1000.png"
+           width="600" height="606"
+           alt="La nostra pizza margherita appena sfornata"
+           data-alt-it="La nostra pizza margherita appena sfornata"
+           data-alt-en="Our freshly baked margherita pizza">
+    </picture>
   </div>
 
   <div class="menu-col">

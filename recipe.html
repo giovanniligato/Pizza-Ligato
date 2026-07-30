@@ -120,7 +120,7 @@
       <button class="icon-btn lang-btn" id="lang-toggle" type="button" aria-label="Switch language">
         <span class="lang-opt lang-opt-it">IT</span><span class="lang-dot" aria-hidden="true">·</span><span class="lang-opt lang-opt-en">EN</span>
       </button>
-      <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="Tema chiaro / scuro — Light / dark theme">
+      <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="Tema scuro">
         <svg class="i-moon-btn" aria-hidden="true"><use href="#i-moon"/></svg>
         <svg class="i-sun-btn" aria-hidden="true"><use href="#i-sun"/></svg>
       </button>
@@ -170,9 +170,9 @@
     <span lang="en">1 kg of flour → <strong>6 dough balls</strong> of 200–250 g</span>
   </p>
 
-  <section class="section" aria-labelledby="ingredienti-title">
+  <section class="section">
     <div class="section-inner">
-      <div class="ingredients-card">
+      <div class="ingredients-card" role="region" aria-labelledby="ingredienti-title">
         <h2 id="ingredienti-title"><span lang="it">Gli Ingredienti</span><span lang="en">The Ingredients</span></h2>
         <p class="sub"><span lang="it">Per 6 pizze</span><span lang="en">For 6 pizzas</span></p>
         <ul class="ingredients-list">
@@ -205,6 +205,8 @@
         </ul>
       </div>
 
+      <section aria-labelledby="metodo-title">
+      <h2 id="metodo-title" class="visually-hidden"><span lang="it">Il procedimento</span><span lang="en">The method</span></h2>
       <ol class="timeline">
         <li class="step">
           <span class="step-num" aria-hidden="true">1</span>
@@ -266,6 +268,7 @@
           <svg aria-hidden="true"><use href="#i-arrow-right"/></svg>
         </a>
       </div>
+      </section>
     </div>
   </section>
 

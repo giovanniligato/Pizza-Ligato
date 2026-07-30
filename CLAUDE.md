@@ -10,7 +10,7 @@ A static website for **Pizza Ligato**, a non-commercial homemade-pizza hobby pro
 
 - **Never commit `prompt.md`** (git-ignored private notes). Check `git status --short` before every commit.
 - **No build step.** Hand-authored HTML/CSS/JS only — no bundlers, no npm, no CDN dependencies (fonts are self-hosted woff2, icons are inline SVG sprites).
-- **Relative URLs only.** The site lives under `/Pizza-Ligato/`, so `css/style.css` and `assets/...` — never root-absolute `/css/...`.
+- **Relative URLs only.** The site lives under `/Pizza-Ligato/`, so `css/style.css` and `assets/...` — never root-absolute `/css/...`. **One sanctioned exception:** `404.html` carries `<base href="/Pizza-Ligato/">` because GitHub Pages serves it at arbitrary (possibly nested) missing URLs where document-relative paths would break. Never add `<base>` to the other pages, and note the 404 page's assets won't load when opened via a plain local `http.server` (which doesn't serve custom 404s anyway).
 - The **inline script in `<head>` must stay first** (right after charset/viewport, before the stylesheet link): it applies theme and language before CSS loads so pages never flash. Every page carries an identical copy.
 
 ## Conventions

@@ -16,6 +16,14 @@
   /* ----- Theme ----- */
   var themeBtn = document.getElementById("theme-toggle");
 
+  /* Single-state accessible name ("Dark theme"), so aria-pressed=true
+     unambiguously means dark mode is on; localized on language change. */
+  function labelThemeBtn() {
+    if (themeBtn) {
+      themeBtn.setAttribute("aria-label", root.lang === "it" ? "Tema scuro" : "Dark theme");
+    }
+  }
+
   function applyTheme(theme, persist) {
     root.dataset.theme = theme;
     if (persist) store("pl-theme", theme);
@@ -47,6 +55,7 @@
       langBtn.setAttribute("aria-label",
         lang === "it" ? "Switch to English" : "Passa all'italiano");
     }
+    labelThemeBtn();
     /* Images carry per-language alt text via data attributes */
     document.querySelectorAll("[data-alt-it]").forEach(function (img) {
       var alt = img.getAttribute(lang === "it" ? "data-alt-it" : "data-alt-en");
