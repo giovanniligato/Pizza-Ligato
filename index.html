@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+  /* Applied before CSS loads so the page never flashes the wrong theme/language.
+     ?theme= and ?lang= URL params act as per-visit overrides (not persisted). */
+  (function () {
+    var d = document.documentElement, q = new URLSearchParams(location.search);
+    function stored(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+    var t = q.get("theme") || stored("pl-theme");
+    if (t !== "dark" && t !== "light") {
+      t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    }
+    d.dataset.theme = t;
+    var l = q.get("lang") || stored("pl-lang");
+    if (l !== "it" && l !== "en") {
+      l = ((navigator.language || "en").toLowerCase().indexOf("it") === 0) ? "it" : "en";
+    }
+    d.lang = l;
+  })();
+  </script>
+  <title>Pizza Ligato — Pizza fatta in casa · Homemade pizza</title>
+  <meta name="description" content="Pizza Ligato: autentiche pizze napoletane fatte in casa, cotte nel forno a legna. Authentic homemade Neapolitan pizzas from a wood-fired oven.">
+  <link rel="canonical" href="https://giovanniligato.github.io/Pizza-Ligato/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#faf7f2">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pizza Ligato — Dove ogni pizza è un'opera d'arte">
+  <meta property="og:description" content="Autentiche pizze napoletane fatte in casa, cotte nel forno a legna. Authentic homemade Neapolitan pizzas from a wood-fired oven.">
+  <meta property="og:url" content="https://giovanniligato.github.io/Pizza-Ligato/">
+  <meta property="og:image" content="https://giovanniligato.github.io/Pizza-Ligato/assets/img/og-image.jpg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon/favicon-192.png">
+  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/cormorant-garamond-v21-latin-600.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-v20-latin-regular.woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<svg style="display:none" aria-hidden="true">
+  <defs>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="4"/>
+      <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+    </symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+    </symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m6 9 6 6 6-6"/>
+    </symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>
+    </symbol>
+    <symbol id="i-snowflake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17M8.5 4 12 6.5 15.5 4M8.5 20 12 17.5l3.5 2.5"/>
+    </symbol>
+    <symbol id="i-timer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="13" r="8"/>
+      <path d="M12 9v4l2.5 2.5M9 2h6"/>
+    </symbol>
+    <symbol id="i-thermometer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/>
+    </symbol>
+    <symbol id="i-droplet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 2.7 17.3 8a7.5 7.5 0 1 1-10.6 0z"/>
+    </symbol>
+    <symbol id="i-wheat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 22v-3"/>
+      <path d="M12 19c-2.5 0-4-1.5-4-4 2.5 0 4 1.5 4 4zm0 0c2.5 0 4-1.5 4-4-2.5 0-4 1.5-4 4z"/>
+      <path d="M12 14c-2.5 0-4-1.5-4-4 2.5 0 4 1.5 4 4zm0 0c2.5 0 4-1.5 4-4-2.5 0-4 1.5-4 4z"/>
+      <path d="M12 9c-2.5 0-4-1.5-4-4 2.5 0 4 1.5 4 4zm0 0c2.5 0 4-1.5 4-4-2.5 0-4 1.5-4 4z"/>
+    </symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 12h14m-6-7 7 7-7 7"/>
+    </symbol>
+    <symbol id="i-pizza" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 21 6 3.5A16 16 0 0 1 20.5 18Z"/>
+      <path d="M7.2 6.3a12.5 12.5 0 0 1 10.5 10.5"/>
+      <circle cx="9.5" cy="11" r="1.1"/>
+      <circle cx="13" cy="13.5" r="1.1"/>
+      <circle cx="8.5" cy="16" r="1.1"/>
+    </symbol>
+    <symbol id="i-github" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+      <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.05.78 2.12v3.15c0 .3.21.66.8.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#main"><span lang="it">Vai al contenuto</span><span lang="en">Skip to content</span></a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="logo" aria-hidden="true"></span>
+      <span class="brand-name">Pizza Ligato</span>
+    </a>
+    <nav class="site-nav" aria-label="Principale / Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="menu.html"><span lang="it">Menù</span><span lang="en">Menu</span></a></li>
+        <li><a href="recipe.html"><span lang="it">L'Impasto</span><span lang="en">The Dough</span></a></li>
+      </ul>
+    </nav>
+    <div class="controls">
+      <button class="icon-btn lang-btn" id="lang-toggle" type="button" aria-label="Switch language">
+        <span class="lang-opt lang-opt-it">IT</span><span class="lang-dot" aria-hidden="true">·</span><span class="lang-opt lang-opt-en">EN</span>
+      </button>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="Tema chiaro / scuro — Light / dark theme">
+        <svg class="i-moon-btn" aria-hidden="true"><use href="#i-moon"/></svg>
+        <svg class="i-sun-btn" aria-hidden="true"><use href="#i-sun"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div>
+      <span class="logo logo-hero" aria-hidden="true"></span>
+      <h1 class="wordmark">Pizza Ligato</h1>
+      <p class="tagline">
+        <span lang="it">Dove ogni pizza è un'opera d'arte</span>
+        <span lang="en">Where every pizza is a work of art</span>
+      </p>
+      <div class="dot-sep" aria-hidden="true">·</div>
+      <p class="hero-sub">
+        <span lang="it">Pizza napoletana fatta in casa · Forno a legna</span>
+        <span lang="en">Homemade Neapolitan pizza · Wood-fired oven</span>
+      </p>
+    </div>
+    <a class="hero-scroll" href="#storia" aria-label="Scorri / Scroll">
+      <svg aria-hidden="true"><use href="#i-chevron-down"/></svg>
+    </a>
+  </section>
+
+  <section class="section" id="storia">
+    <div class="section-inner story-grid">
+      <div class="story-photo">
+        <picture>
+          <source type="image/webp" srcset="assets/img/oven-800.webp 800w, assets/img/oven-1400.webp 1400w" sizes="(min-width: 860px) 42vw, 92vw">
+          <img src="assets/img/oven-800.jpg" srcset="assets/img/oven-800.jpg 800w, assets/img/oven-1400.jpg 1400w" sizes="(min-width: 860px) 42vw, 92vw"
+               width="800" height="1024" loading="lazy"
+               alt="Una pizza cuoce nel forno a legna accanto alla fiamma viva"
+               data-alt-it="Una pizza cuoce nel forno a legna accanto alla fiamma viva"
+               data-alt-en="A pizza baking in the wood-fired oven beside the open flame">
+        </picture>
+      </div>
+      <div class="story-text">
+        <span class="eyebrow"><span lang="it">La nostra storia</span><span lang="en">Our story</span></span>
+        <h2>
+          <span lang="it">Fatta in casa, senza compromessi</span>
+          <span lang="en">Homemade, without compromise</span>
+        </h2>
+        <p lang="it">Pizza Ligato nasce da una passione: quella di un ingegnere informatico di giorno e pizzaiolo per vocazione la sera. Un progetto non commerciale, creato per il puro piacere di condividere una buona pizza con gli amici.</p>
+        <p lang="en">Pizza Ligato was born of a passion: that of a computer engineer by day and a pizzaiolo by calling at night. A non-commercial project, created for the pure pleasure of sharing good pizza with friends.</p>
+        <p lang="it">Autentiche pizze napoletane, preparate con ingredienti selezionati con cura e cotte nel forno a legna tradizionale. Cucino di rado ma, quando lo faccio, non accetto compromessi: materie prime eccellenti e un'attenzione assoluta a ogni dettaglio.</p>
+        <p lang="en">Authentic Neapolitan pizzas, made with carefully selected ingredients and baked in a traditional wood-fired oven. I rarely cook but, when I do, I accept no compromise: excellent raw ingredients and absolute attention to every detail.</p>
+        <p class="story-sign">
+          <span lang="it">— Ingegnere di giorno, pizzaiolo la sera</span>
+          <span lang="en">— Computer engineer by day, pizzaiolo by night</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="Numeri / Key numbers">
+    <div class="stat">
+      <svg class="ember" aria-hidden="true"><use href="#i-flame"/></svg>
+      <div class="stat-value">400–450 °C</div>
+      <span class="stat-label"><span lang="it">Forno a legna</span><span lang="en">Wood-fired oven</span></span>
+    </div>
+    <div class="stat">
+      <svg aria-hidden="true"><use href="#i-snowflake"/></svg>
+      <div class="stat-value">20 h</div>
+      <span class="stat-label"><span lang="it">Di lievitazione</span><span lang="en">Slow fermentation</span></span>
+    </div>
+    <div class="stat">
+      <svg aria-hidden="true"><use href="#i-timer"/></svg>
+      <div class="stat-value">≈ 90 s</div>
+      <span class="stat-label"><span lang="it">Di cottura</span><span lang="en">Bake time</span></span>
+    </div>
+  </section>
+
+  <section class="section" id="esplora">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="eyebrow"><span lang="it">Scoprite</span><span lang="en">Discover</span></span>
+        <h2 class="section-title">
+          <span lang="it">Il rito della pizza</span>
+          <span lang="en">The ritual of pizza</span>
+        </h2>
+      </div>
+      <div class="cards">
+        <a class="card card--menu" href="menu.html">
+          <span class="eyebrow"><span lang="it">Il menù</span><span lang="en">The menu</span></span>
+          <h3><span lang="it">La Nostra Selezione</span><span lang="en">Our Selection</span></h3>
+          <p lang="it">Ventuno pizze tra classiche intramontabili e speciali d'autore, tutte nate dal forno a legna.</p>
+          <p lang="en">Twenty-one pizzas, from timeless classics to signature creations, all born of the wood-fired oven.</p>
+          <span class="card-link">
+            <span lang="it">Sfoglia il menù</span><span lang="en">Browse the menu</span>
+            <svg aria-hidden="true"><use href="#i-arrow-right"/></svg>
+          </span>
+          <img class="card-pizza" src="assets/img/margherita-cutout-600.webp"
+               width="600" height="547" loading="lazy"
+               alt="La nostra pizza margherita"
+               data-alt-it="La nostra pizza margherita"
+               data-alt-en="Our margherita pizza">
+        </a>
+        <a class="card card--dough" href="recipe.html">
+          <span class="eyebrow"><span lang="it">La ricetta</span><span lang="en">The recipe</span></span>
+          <h3><span lang="it">L'Impasto a Lunga Lievitazione</span><span lang="en">The Slow-Fermented Dough</span></h3>
+          <p lang="it">Venti ore di maturazione a freddo per un impasto leggero, alveolato e ad alta digeribilità. Nessun segreto.</p>
+          <p lang="en">Twenty hours of cold fermentation for a light, airy and highly digestible dough. No secrets.</p>
+          <span class="card-link">
+            <span lang="it">Leggi la ricetta</span><span lang="en">Read the recipe</span>
+            <svg aria-hidden="true"><use href="#i-arrow-right"/></svg>
+          </span>
+          <svg class="card-watermark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><use href="#i-wheat"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <span class="logo footer-logo" aria-hidden="true"></span>
+  <p class="footer-note">
+    <span lang="it">Il menù cambia con le stagioni e l'umore del pizzaiolo.</span>
+    <span lang="en">The menu follows the seasons and the pizzaiolo's mood.</span>
+  </p>
+  <div class="footer-links">
+    <a href="https://github.com/giovanniligato/Pizza-Ligato" rel="noopener">
+      <svg aria-hidden="true"><use href="#i-github"/></svg>
+      <span>GitHub</span>
+    </a>
+  </div>
+  <p class="footer-fine">
+    <span lang="it">Pizza Ligato — un progetto hobby non commerciale, fatto con cura (e farina).</span>
+    <span lang="en">Pizza Ligato — a non-commercial hobby project, made with care (and flour).</span>
+  </p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

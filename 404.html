@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+  (function () {
+    var d = document.documentElement, q = new URLSearchParams(location.search);
+    function stored(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+    var t = q.get("theme") || stored("pl-theme");
+    if (t !== "dark" && t !== "light") {
+      t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    }
+    d.dataset.theme = t;
+    var l = q.get("lang") || stored("pl-lang");
+    if (l !== "it" && l !== "en") {
+      l = ((navigator.language || "en").toLowerCase().indexOf("it") === 0) ? "it" : "en";
+    }
+    d.lang = l;
+  })();
+  </script>
+  <title>404 — Pizza Ligato</title>
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#faf7f2">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16.png">
+  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<main id="main">
+  <section class="error-hero">
+    <div>
+      <span class="logo logo-hero" aria-hidden="true"></span>
+      <p class="error-code">404</p>
+      <p>
+        <span lang="it">Questa pizza non esiste.</span>
+        <span lang="en">This pizza doesn't exist.</span>
+      </p>
+      <a class="btn-line" href="index.html">
+        <span lang="it">Torna alla home</span>
+        <span lang="en">Back to the home page</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<script src="js/main.js"></script>
+</body>
+</html>
